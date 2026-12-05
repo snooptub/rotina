@@ -1,0 +1,11 @@
+ALUNO: Caio
+PROJETO: Aplicativo de monitoramento de hábitos
+
+URL DA APLICAÇÃO PUBLICADA:
+https://...
+
+REPOSITÓRIO GITHUB:
+https://github.com/...
+
+VÍDEO NO YOUTUBE — NÃO LISTADO:
+https://youtu.be/...
